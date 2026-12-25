@@ -1,0 +1,416 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Henry Díaz | Personal Chef</title>
+
+  <meta name="description" content="Experiências privadas de gastronomia peruana e Nikkei em Balneário Camboriú e Blumenau.">
+
+  <meta name="theme-color" content="#173B32">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <a href="#inicio" class="logo">
+      HENRY DÍAZ
+      <span>PERSONAL CHEF</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="navigation" id="navigation">
+      <a href="#experiencias" data-i18n="nav1">Experiências</a>
+      <a href="#oficinas" data-i18n="nav2">Oficinas</a>
+      <a href="#sobre" data-i18n="nav3">Sobre</a>
+      <a href="#contato" data-i18n="nav4">Contato</a>
+
+      <div class="language">
+        <button id="languageToggle" aria-label="Selecionar idioma">
+          <span class="globe">◎</span>
+          <span id="currentLanguage">PT</span>
+        </button>
+
+        <div class="language-options" id="languageOptions">
+          <button data-lang="pt">Português</button>
+          <button data-lang="es">Español</button>
+          <button data-lang="en">English</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO: FOTO HENRY -->
+    <section class="hero" id="inicio">
+
+      <img
+        src="henry.jpg"
+        alt="Henry Díaz"
+        class="hero-image"
+      >
+
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <span class="eyebrow reveal" data-i18n="heroEyebrow">
+          EXPERIÊNCIAS GASTRONÔMICAS PRIVADAS
+        </span>
+
+        <h1 class="reveal" data-i18n="heroTitle">
+          O QUE VAMOS COZINHAR JUNTOS HOJE?
+        </h1>
+
+        <p class="hero-description reveal" data-i18n="heroDescription">
+          Já imaginou ter uma das melhores gastronomias do mundo
+          preparada especialmente para você, na sua casa?
+        </p>
+
+        <a href="#experiencias" class="outline-button reveal" data-i18n="discover">
+          DESCUBRA AS EXPERIÊNCIAS
+        </a>
+      </div>
+
+      <div class="hero-bottom">
+        <span>PERUVIAN CUISINE · NIKKEI</span>
+        <span>SC · BRASIL</span>
+      </div>
+
+      <div class="scroll-indicator">
+        <span></span>
+      </div>
+
+    </section>
+
+
+    <!-- EXPERIENCIAS -->
+    <section class="intro section-padding" id="experiencias">
+
+      <div class="section-label reveal" data-i18n="introLabel">
+        UMA NOVA FORMA DE VIVER A GASTRONOMIA
+      </div>
+
+      <h2 class="intro-title reveal" data-i18n="introTitle">
+        Sabores que atravessam fronteiras.
+        Experiências que chegam até você.
+      </h2>
+
+      <p class="intro-text reveal" data-i18n="introText">
+        A riqueza da gastronomia peruana e a criatividade da
+        cozinha Nikkei em experiências pensadas para compartilhar,
+        descobrir e aproveitar.
+      </p>
+
+    </section>
+
+
+    <!-- PERSONAL CHEF -->
+    <section class="service-section">
+
+      <div class="service-image reveal">
+        <img src="salmowelinton.jpg" alt="Experiência gastronômica">
+      </div>
+
+      <div class="service-content reveal">
+
+        <span class="section-label" data-i18n="chefLabel">
+          01 / PERSONAL CHEF
+        </span>
+
+        <h2 data-i18n="chefTitle">
+          Uma experiência gastronômica no conforto da sua casa.
+        </h2>
+
+        <p data-i18n="chefText">
+          Menus personalizados, sabores surpreendentes e uma
+          experiência privada preparada especialmente para você
+                    e seus convidados.
+        </p>
+
+        <p class="service-details" data-i18n="chefDetails">
+          Jantares privados · Celebrações · Ocasiões especiais
+        </p>
+
+        <div class="service-cta">
+          <h3 data-i18n="slogan">
+            VOCÊ ESCOLHE A OCASIÃO.
+            NÓS CRIAMOS A EXPERIÊNCIA.
+          </h3>
+
+          <a href="https://wa.me/5547997886548"
+             class="gold-button"
+             target="_blank"
+             rel="noopener"
+             data-i18n="talk">
+            FALA COMIGO
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- GASTRONOMIA -->
+    <section class="food-section section-padding">
+
+      <div class="section-heading reveal">
+        <span class="section-label" data-i18n="foodLabel">
+          UMA GASTRONOMIA, MUITAS DESCOBERTAS
+        </span>
+
+        <h2 data-i18n="foodTitle">
+          O universo de sabores do Peru.
+        </h2>
+
+        <p data-i18n="foodText">
+          Tradição, identidade e criatividade em cada preparação.
+        </p>
+      </div>
+
+      <div class="food-grid">
+
+        <article class="food-card reveal">
+          <img src="cevicheamazonico.jpg" alt="Ceviche amazônico">
+          <span>01</span>
+        </article>
+
+        <article class="food-card reveal">
+          <img src="tiraditoajiamarillo.jpg" alt="Tiradito">
+          <span>02</span>
+        </article>
+
+        <article class="food-card reveal">
+          <img src="causacamaron.jpg" alt="Causa peruana">
+          <span>03</span>
+        </article>
+
+        <article class="food-card reveal">
+          <img src="niguimarmol.jpg" alt="Niguiri">
+          <span>04</span>
+        </article>
+
+        <article class="food-card reveal">
+          <img src="arrozmariscos.jpg" alt="Arroz com frutos do mar">
+          <span>05</span>
+        </article>
+
+        <article class="food-card reveal">
+          <img src="tiradito.jpg" alt="Tiradito peruano">
+          <span>06</span>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- OFICINAS -->
+    <section class="workshop-section" id="oficinas">
+
+      <div class="workshop-image reveal">
+        <img src="sushiroll.jpg" alt="Oficina culinária">
+      </div>
+
+      <div class="workshop-content reveal">
+
+        <span class="section-label" data-i18n="workLabel">
+          02 / OFICINAS CULINÁRIAS
+        </span>
+
+        <h2 data-i18n="workTitle">
+          Que tal colocar a mão na massa e descobrir novos sabores?
+        </h2>
+
+        <p data-i18n="workText">
+          Muito além de uma aula de cozinha, uma experiência para
+          aprender, experimentar e compartilhar os sabores da
+          gastronomia peruana e Nikkei.
+        </p>
+
+        <p class="service-details" data-i18n="workDetails">
+          Casais · Amigos · Aniversários · Empresas
+        </p>
+
+        <div class="service-cta">
+          <h3 data-i18n="slogan">
+            VOCÊ ESCOLHE A OCASIÃO.
+            NÓS CRIAMOS A EXPERIÊNCIA.
+          </h3>
+
+          <a href="https://wa.me/5547997886548"
+             class="gold-button"
+             target="_blank"
+             rel="noopener"
+             data-i18n="talk">
+            FALA COMIGO
+          </a>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- OUTRAS EXPERIENCIAS -->
+    <section class="moments section-padding">
+
+      <div class="section-heading reveal">
+        <span class="section-label" data-i18n="momentsLabel">
+          MOMENTOS PARA COMPARTILHAR
+        </span>
+
+        <h2 data-i18n="momentsTitle">
+          Uma experiência para cada ocasião.
+        </h2>
+      </div>
+
+      <div class="moments-grid">
+
+        <div class="moment reveal">
+          <img src="cevichedelbosque.jpg" alt="Experiência gastronômica">
+          <h3 data-i18n="moment1">Encontros especiais</h3>
+        </div>
+
+        <div class="moment reveal">
+          <img src="chaufa.jpg" alt="Cozinha peruana">
+          <h3 data-i18n="moment2">Celebrações</h3>
+        </div>
+
+        <div class="moment reveal">
+          <img src="yosushi.jpg" alt="Experiência Nikkei">
+          <h3 data-i18n="moment3">Experiências em grupo</h3>
+        </div>
+
+      </div>
+
+      <div class="moments-footer reveal">
+        <h3 data-i18n="slogan">
+          VOCÊ ESCOLHE A OCASIÃO.
+          NÓS CRIAMOS A EXPERIÊNCIA.
+        </h3>
+
+        <a href="https://wa.me/5547997886548"
+           class="gold-button"
+           target="_blank"
+           rel="noopener"
+           data-i18n="talk">
+          FALA COMIGO
+        </a>
+      </div>
+
+    </section>
+
+
+    <!-- SOBRE HENRY -->
+    <section class="about-section" id="sobre">
+
+      <div class="about-image reveal">
+        <img src="henry.jpg" alt="Henry Díaz">
+      </div>
+
+      <div class="about-content reveal">
+
+        <span class="section-label" data-i18n="aboutLabel">
+          UM POUCO SOBRE MIM
+        </span>
+
+        <h2 data-i18n="aboutTitle">
+          A cozinha é minha maneira de conectar culturas.
+        </h2>
+
+        <p data-i18n="aboutText">
+          Sou Henry Díaz, cozinheiro peruano apaixonado pela
+          diversidade de sabores, ingredientes e histórias
+          que a gastronomia pode proporcionar.
+        </p>
+
+        <p data-i18n="aboutText2">
+          Minha cozinha tem raízes peruanas e encontra na
+          criatividade novas maneiras de surpreender.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- FECHAMENTO: BALNEARIO CAMBORIU -->
+    <section class="closing" id="contato">
+
+      <img src="bccity.jpg" alt="Balneário Camboriú" class="closing-image">
+
+      <div class="closing-overlay"></div>
+
+      <div class="closing-content reveal">
+
+        <span class="section-label" data-i18n="closingLabel">
+          BALNEÁRIO CAMBORIÚ · BLUMENAU
+        </span>
+
+        <h2 data-i18n="closingTitle">
+          Sua próxima experiência começa aqui.
+        </h2>
+
+        <p data-i18n="closingText">
+          Vamos criar juntos um momento especial?
+        </p>
+
+        <a href="https://wa.me/5547997886548"
+           class="gold-button"
+           target="_blank"
+           rel="noopener"
+           data-i18n="talk">
+          FALA COMIGO
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <a href="#inicio" class="logo">
+      HENRY DÍAZ
+      <span>PERSONAL CHEF</span>
+    </a>
+
+    <div class="social-links">
+      <a href="https://www.instagram.com/genrids/"
+         target="_blank" rel="noopener">INSTAGRAM</a>
+
+      <a href="https://www.tiktok.com/@08rabbit"
+         target="_blank" rel="noopener">TIKTOK</a>
+
+      <a href="https://wa.me/5547997886548"
+         target="_blank" rel="noopener">WHATSAPP</a>
+    </div>
+
+    <p class="footer-signature">
+      A digital experience by Henry Díaz
+    </p>
+
+  </footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
