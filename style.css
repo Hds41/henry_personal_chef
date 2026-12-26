@@ -898,3 +898,22 @@ button {
     transform: none;
   }
 }
+
+
+/* AJUSTE DEL SELECTOR DE IDIOMAS EN MÓVILES */
+@media (max-width: 700px) {
+  .language-options {
+    left: 0;
+    right: auto;
+    top: calc(100% + 8px);
+    min-width: 150px;
+    width: max-content;
+    max-width: calc(100vw - 32px);
+    z-index: 1005;
+  }
+
+  .language-options button {
+    white-space: nowrap;
+  }
+}
+
